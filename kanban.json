@@ -1,13 +1,18 @@
 {
   "version": 18,
   "metadata": {
-    "instance_id": "33c124d3-a5e0-4e93-8f81-386e5047ef39",
-    "saved_at": "2026-12-14T04:11:53.767813232Z",
+    "instance_id": "1dcdf0cc-c14b-4bcc-bd6a-3bc068517c39",
+    "saved_at": "2026-12-14T04:38:49.582684723Z",
     "writer_version": "0.9.0",
     "writer_commit": "refs/tags/v0.9.0"
   },
   "data": {
-    "archived_boards": [],
+    "archived_boards": [
+      {
+        "archived_at": "2026-12-14T04:38:49.581848421Z",
+        "entity_id": "b3f05b15-941a-4124-87bf-e1b923fb0e8f"
+      }
+    ],
     "archived_cards": [],
     "boards": [
       {
@@ -171,6 +176,42 @@
         "task_sort_field": "Default",
         "task_sort_order": "Ascending",
         "updated_at": "2026-12-14T04:11:53.767199567Z"
+      },
+      {
+        "active_sprint_id": null,
+        "card_prefix": null,
+        "created_at": "2026-12-14T04:29:33.939231472Z",
+        "description": null,
+        "id": "a6db5a96-85e1-4b95-a1e1-4e063563b9af",
+        "name": "Clipboard",
+        "next_sprint_number": 1,
+        "position": 9,
+        "sprint_duration_days": null,
+        "sprint_name_used_count": 0,
+        "sprint_names": [],
+        "sprint_prefix": null,
+        "task_list_view": "Flat",
+        "task_sort_field": "Default",
+        "task_sort_order": "Ascending",
+        "updated_at": "2026-12-14T04:29:33.939231472Z"
+      },
+      {
+        "active_sprint_id": null,
+        "card_prefix": null,
+        "created_at": "2026-12-14T04:38:10.695961007Z",
+        "description": null,
+        "id": "b3f05b15-941a-4124-87bf-e1b923fb0e8f",
+        "name": "Sandbox",
+        "next_sprint_number": 1,
+        "position": 10,
+        "sprint_duration_days": null,
+        "sprint_name_used_count": 0,
+        "sprint_names": [],
+        "sprint_prefix": null,
+        "task_list_view": "Flat",
+        "task_sort_field": "Default",
+        "task_sort_order": "Ascending",
+        "updated_at": "2026-12-14T04:38:10.695961007Z"
       }
     ],
     "cards": [
@@ -268,6 +309,25 @@
         "status": "Todo",
         "title": "curl",
         "updated_at": "2026-12-14T04:04:51.949570067Z"
+      },
+      {
+        "board_id": "a6db5a96-85e1-4b95-a1e1-4e063563b9af",
+        "card_number": 15,
+        "column_id": "9b9927c0-ebfc-4a42-afdd-a9b97123c055",
+        "completed_at": null,
+        "created_at": "2026-12-14T04:29:45.935075111Z",
+        "description": null,
+        "due_date": null,
+        "id": "9a5f00e5-5839-4b53-bdb1-24961ea04b02",
+        "points": null,
+        "position": 0,
+        "prefix": "task",
+        "priority": "Medium",
+        "sprint_id": null,
+        "sprint_logs": [],
+        "status": "Todo",
+        "title": "Vim integration",
+        "updated_at": "2026-12-14T04:29:45.935075111Z"
       },
       {
         "board_id": "ddc8fab8-204d-4a01-a0fd-4aef50a08b8b",
@@ -533,6 +593,26 @@
         "wip_limit": null
       },
       {
+        "board_id": "a6db5a96-85e1-4b95-a1e1-4e063563b9af",
+        "created_at": "2026-12-14T04:29:33.939236095Z",
+        "default_status": "Todo",
+        "id": "9b9927c0-ebfc-4a42-afdd-a9b97123c055",
+        "name": "TODO",
+        "position": 0,
+        "updated_at": "2026-12-14T04:29:33.939236095Z",
+        "wip_limit": null
+      },
+      {
+        "board_id": "b3f05b15-941a-4124-87bf-e1b923fb0e8f",
+        "created_at": "2026-12-14T04:38:10.695965723Z",
+        "default_status": "Todo",
+        "id": "d0ac8e6c-f85b-481d-9191-e40b0f84162e",
+        "name": "TODO",
+        "position": 0,
+        "updated_at": "2026-12-14T04:38:10.695965723Z",
+        "wip_limit": null
+      },
+      {
         "board_id": "ddc8fab8-204d-4a01-a0fd-4aef50a08b8b",
         "created_at": "2026-12-14T03:46:39.030688706Z",
         "default_status": "InProgress",
@@ -620,6 +700,26 @@
         "name": "Doing",
         "position": 1,
         "updated_at": "2026-12-14T04:11:53.767206116Z",
+        "wip_limit": null
+      },
+      {
+        "board_id": "a6db5a96-85e1-4b95-a1e1-4e063563b9af",
+        "created_at": "2026-12-14T04:29:33.939238191Z",
+        "default_status": "InProgress",
+        "id": "6f17a989-145f-4653-ba4f-87446ac3ffb2",
+        "name": "Doing",
+        "position": 1,
+        "updated_at": "2026-12-14T04:29:33.939238191Z",
+        "wip_limit": null
+      },
+      {
+        "board_id": "b3f05b15-941a-4124-87bf-e1b923fb0e8f",
+        "created_at": "2026-12-14T04:38:10.695967538Z",
+        "default_status": "InProgress",
+        "id": "0db9ab59-2b05-4669-9775-b42ae7edb7c5",
+        "name": "Doing",
+        "position": 1,
+        "updated_at": "2026-12-14T04:38:10.695967538Z",
         "wip_limit": null
       },
       {
@@ -711,6 +811,26 @@
         "position": 2,
         "updated_at": "2026-12-14T04:11:53.767207057Z",
         "wip_limit": null
+      },
+      {
+        "board_id": "a6db5a96-85e1-4b95-a1e1-4e063563b9af",
+        "created_at": "2026-12-14T04:29:33.939244066Z",
+        "default_status": "Done",
+        "id": "7f293ed6-97a6-4475-85cc-f2b4cb8d4c8e",
+        "name": "Complete",
+        "position": 2,
+        "updated_at": "2026-12-14T04:29:33.939244066Z",
+        "wip_limit": null
+      },
+      {
+        "board_id": "b3f05b15-941a-4124-87bf-e1b923fb0e8f",
+        "created_at": "2026-12-14T04:38:10.695968427Z",
+        "default_status": "Done",
+        "id": "1a571890-4b32-4df6-ae13-fc89136dd934",
+        "name": "Complete",
+        "position": 2,
+        "updated_at": "2026-12-14T04:38:10.695968427Z",
+        "wip_limit": null
       }
     ],
     "graph": {
@@ -726,7 +846,7 @@
     },
     "prefixes": [
       {
-        "card_counter": 14,
+        "card_counter": 15,
         "name": "task",
         "sprint_counter": 0
       }
