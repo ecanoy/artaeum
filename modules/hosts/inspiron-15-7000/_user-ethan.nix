@@ -44,5 +44,7 @@
       settings.user.name = "Ethan Canoy";
       settings.user.email = "ethancanoy48@gmail.com";
     };
+
+    programs.bash.shellAliases.nrs = "sudo nixos-rebuild switch --flake ~/.artaeum#inspiron-15-7000";
   };
 }

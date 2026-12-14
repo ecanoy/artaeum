@@ -13,7 +13,7 @@
         lsgen = "sudo nix-env -p /nix/var/nix/profiles/system --list-generations";
         delgen = "sudo nix-env -p /nix/var/nix/profiles/system --delete-generations";
         clnix = "sudo nix-collect-garbage";
-        nrs = "sudo nixos-rebuild switch --flake";
+        #nrs = "sudo nixos-rebuild switch --flake";
         #nrb = "sudo nixos-rebuild switch --rollback";
       };
       shellInit = builtins.readFile ./scripts/swgen.sh;
