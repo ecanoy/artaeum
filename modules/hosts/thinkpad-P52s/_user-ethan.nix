@@ -27,7 +27,6 @@
         VISUAL = "vim";
       };
 
-      # TODO: Make modules for these
       packages = with pkgs; [
         curl
         jq
@@ -36,6 +35,7 @@
         zathura
         lazygit
         fetch
+        kanban
       ];
     };
 
