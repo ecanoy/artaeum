@@ -3,11 +3,8 @@
     let
       version = "0.0.1";
       revision = inputs.self.shortRev or "dirty";
-    in
-    inputs.flake-parts.lib.mkFlake { inherit inputs; } {
-      imports = [ (inputs.import-tree ./modules) ];
 
-      flake.nixosModules.artaeum = {
+      artaeum = {
         nix.settings = {
           abort-on-warn = true;
           allow-dirty = false;
@@ -25,6 +22,19 @@
           }
         '';
       };
+
+      flake = inputs.flake-parts.lib.mkFlake { inherit inputs; } {
+        imports = [ (inputs.import-tree ./modules) ];
+      };
+
+    in
+
+    flake // {
+      nixosConfigurations = builtins.mapAttrs
+        (_: host: host.extendModules {
+          modules = [ artaeum ];
+        })
+        flake.nixosConfigurations;
     };
 
   inputs = {
