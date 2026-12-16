@@ -8,6 +8,11 @@
       imports = [ (inputs.import-tree ./modules) ];
 
       flake.nixosModules.artaeum = {
+        nix.settings = {
+          abort-on-warn = true;
+          allow-dirty = false;
+        };
+
         system.configurationRevision = inputs.self.rev or inputs.self.dirtyRev or null;
         environment.etc."artaeum-version".text = "${version}-${revision}\n";
 

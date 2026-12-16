@@ -98,6 +98,7 @@ ShellRoot {
                 memProc.running = true;
                 bat0Proc.running = true;
                 bat1Proc.running = true;
+                versionFile.reload();
             }
         }
 
@@ -111,9 +112,7 @@ ShellRoot {
         FileView {
             id: versionFile
             path: "/etc/artaeum-version"
-            watchChanges:true
             printErrors: false
-            onFileChanged: this.reload()
         }
 
         Text {
