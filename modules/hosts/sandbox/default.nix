@@ -13,6 +13,7 @@
       modules = [ 
         config.flake.nixosModules.home-manager
         config.flake.nixosModules.global-root
+        config.flake.nixosModules.sqlite
 
         {
           boot.isContainer = true;
