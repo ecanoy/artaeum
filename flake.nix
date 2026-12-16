@@ -1,5 +1,41 @@
 {
-  outputs = inputs: inputs.flake-parts.lib.mkFlake { inherit inputs; } (inputs.import-tree ./modules);
+  outputs = inputs:
+    let
+      version = "0.0.1";
+      revision = inputs.self.shortRev or "dirty";
+
+      artaeum = {
+        nix.settings = {
+          abort-on-warn = true;
+          allow-dirty = false;
+        };
+
+        system.configurationRevision = inputs.self.rev or inputs.self.dirtyRev or null;
+        environment.etc."artaeum-version".text = "${version}-${revision}\n";
+
+        programs.bash.interactiveShellInit = ''
+          artaeum() {
+            local revision
+            revision=$(nixos-version --configuration-revision 2>/dev/null) || revision=unknown
+            echo "Artaeum $(< /etc/artaeum-version)"
+            echo "Flake Revision: $revision"
+          }
+        '';
+      };
+
+      flake = inputs.flake-parts.lib.mkFlake { inherit inputs; } {
+        imports = [ (inputs.import-tree ./modules) ];
+      };
+
+    in
+
+    flake // {
+      nixosConfigurations = builtins.mapAttrs
+        (_: host: host.extendModules {
+          modules = [ artaeum ];
+        })
+        flake.nixosConfigurations;
+    };
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";

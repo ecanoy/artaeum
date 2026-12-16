@@ -98,6 +98,7 @@ ShellRoot {
                 memProc.running = true;
                 bat0Proc.running = true;
                 bat1Proc.running = true;
+                versionFile.reload();
             }
         }
 
@@ -106,6 +107,25 @@ ShellRoot {
         anchors.right: true;
         implicitHeight: 30;
         color: root.colBg;
+
+
+        FileView {
+            id: versionFile
+            path: "/etc/artaeum-version"
+            printErrors: false
+        }
+
+        Text {
+            anchors.centerIn: parent
+            text: "Artaeum " + versionFile.text().trim()
+            color: root.colCyan
+            font {
+                family: root.fontFamily
+                pixelSize: root.fontSize
+                bold: true
+            }
+        }
+
 
         RowLayout {
             anchors.fill: parent;
