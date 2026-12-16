@@ -8,7 +8,17 @@
       imports = [ (inputs.import-tree ./modules) ];
 
       flake.nixosModules.artaeum = {
+        system.configurationRevision = inputs.self.rev or inputs.self.dirtyRev or null;
         environment.etc."artaeum-version".text = "${version}-${revision}\n";
+
+        programs.bash.interactiveShellInit = ''
+          artaeum() {
+            local revision
+            revision=$(nixos-version --configuration-revision 2>/dev/null) || revision=unknown
+            echo "Artaeum $(< /etc/artaeum-version)"
+            echo "Flake Revision: $revision"
+          }
+        '';
       };
     };
 
