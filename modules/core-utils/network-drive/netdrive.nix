@@ -10,6 +10,8 @@
         "noauto"
         "nofail"
         "x-systemd.automount"
+        "file_mode=0666"
+        "dir_mode=0777"
       ];
     };
   };

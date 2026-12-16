@@ -4,6 +4,7 @@
       specialArgs.homeModules = config.flake.homeModules;
       
       modules = [
+        config.flake.nixosModules.artaeum
         config.flake.nixosModules.global-ethan
         config.flake.nixosModules.home-manager
         config.flake.nixosModules.wifi

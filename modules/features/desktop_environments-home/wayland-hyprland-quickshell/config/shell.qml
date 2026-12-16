@@ -107,6 +107,27 @@ ShellRoot {
         implicitHeight: 30;
         color: root.colBg;
 
+
+        FileView {
+            id: versionFile
+            path: "/etc/artaeum-version"
+            watchChanges:true
+            printErrors: false
+            onFileChanged: this.reload()
+        }
+
+        Text {
+            anchors.centerIn: parent
+            text: "Artaeum " + versionFile.text().trim()
+            color: root.colCyan
+            font {
+                family: root.fontFamily
+                pixelSize: root.fontSize
+                bold: true
+            }
+        }
+
+
         RowLayout {
             anchors.fill: parent;
             anchors.margins: 8;

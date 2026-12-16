@@ -1,5 +1,16 @@
 {
-  outputs = inputs: inputs.flake-parts.lib.mkFlake { inherit inputs; } (inputs.import-tree ./modules);
+  outputs = inputs:
+    let
+      version = "0.0.1";
+      revision = inputs.self.shortRev or "dirty";
+    in
+    inputs.flake-parts.lib.mkFlake { inherit inputs; } {
+      imports = [ (inputs.import-tree ./modules) ];
+
+      flake.nixosModules.artaeum = {
+        environment.etc."artaeum-version".text = "${version}-${revision}\n";
+      };
+    };
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";

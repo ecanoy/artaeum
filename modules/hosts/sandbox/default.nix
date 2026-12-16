@@ -11,6 +11,7 @@
   flake.nixosConfigurations.sandbox =   # this is the name of the configuration (how the flake is referenced)
     inputs.nixpkgs.lib.nixosSystem {
       modules = [ 
+        config.flake.nixosModules.artaeum
         config.flake.nixosModules.home-manager
         config.flake.nixosModules.global-root
         config.flake.nixosModules.sqlite
