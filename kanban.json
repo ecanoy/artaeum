@@ -1,8 +1,8 @@
 {
   "version": 18,
   "metadata": {
-    "instance_id": "1dcdf0cc-c14b-4bcc-bd6a-3bc068517c39",
-    "saved_at": "2026-12-14T04:38:49.582684723Z",
+    "instance_id": "0598f360-f478-4e10-9617-1f3e0a588f51",
+    "saved_at": "2026-12-18T03:55:50.833990560Z",
     "writer_version": "0.9.0",
     "writer_commit": "refs/tags/v0.9.0"
   },
@@ -11,6 +11,46 @@
       {
         "archived_at": "2026-12-14T04:38:49.581848421Z",
         "entity_id": "b3f05b15-941a-4124-87bf-e1b923fb0e8f"
+      },
+      {
+        "archived_at": "2026-12-18T03:46:06.630202371Z",
+        "entity_id": "03443261-e822-4d13-812a-cb9f74276718"
+      },
+      {
+        "archived_at": "2026-12-18T03:48:15.874659095Z",
+        "entity_id": "ddc8fab8-204d-4a01-a0fd-4aef50a08b8b"
+      },
+      {
+        "archived_at": "2026-12-18T03:48:40.624454668Z",
+        "entity_id": "e0e1c0e0-591d-4d74-8f50-353cdbe8493b"
+      },
+      {
+        "archived_at": "2026-12-18T03:49:36.699367714Z",
+        "entity_id": "fb0c8e7a-c8cf-432d-a1d5-c28e5fb887d9"
+      },
+      {
+        "archived_at": "2026-12-18T03:49:41.843109894Z",
+        "entity_id": "2529a839-949b-4478-b816-154a09db2000"
+      },
+      {
+        "archived_at": "2026-12-18T03:50:37.080906882Z",
+        "entity_id": "a6db5a96-85e1-4b95-a1e1-4e063563b9af"
+      },
+      {
+        "archived_at": "2026-12-18T03:52:40.210520423Z",
+        "entity_id": "53369686-363c-4336-b686-33b3bb7839c1"
+      },
+      {
+        "archived_at": "2026-12-18T03:53:06.968920221Z",
+        "entity_id": "75a6dc1f-8291-493d-946b-36e5e3bf4bcd"
+      },
+      {
+        "archived_at": "2026-12-18T03:53:52.564118818Z",
+        "entity_id": "9a3e2e12-4194-4810-b83f-0181260d108a"
+      },
+      {
+        "archived_at": "2026-12-18T03:54:24.228110202Z",
+        "entity_id": "de1ad210-1b3b-4b9e-ad1a-c73818e197f6"
       }
     ],
     "archived_cards": [],
@@ -48,8 +88,8 @@
         "sprint_prefix": null,
         "task_list_view": "Flat",
         "task_sort_field": "Default",
-        "task_sort_order": "Ascending",
-        "updated_at": "2026-12-14T03:51:48.107744013Z"
+        "task_sort_order": "Descending",
+        "updated_at": "2026-12-18T03:43:39.448687069Z"
       },
       {
         "active_sprint_id": null,
@@ -212,6 +252,24 @@
         "task_sort_field": "Default",
         "task_sort_order": "Ascending",
         "updated_at": "2026-12-14T04:38:10.695961007Z"
+      },
+      {
+        "active_sprint_id": null,
+        "card_prefix": null,
+        "created_at": "2026-12-18T03:44:10.964025537Z",
+        "description": null,
+        "id": "13387261-b7b8-4144-96c2-ae07b101d970",
+        "name": "default",
+        "next_sprint_number": 1,
+        "position": 10,
+        "sprint_duration_days": null,
+        "sprint_name_used_count": 0,
+        "sprint_names": [],
+        "sprint_prefix": null,
+        "task_list_view": "Flat",
+        "task_sort_field": "Priority",
+        "task_sort_order": "Descending",
+        "updated_at": "2026-12-18T03:55:50.832999051Z"
       }
     ],
     "cards": [
@@ -330,6 +388,44 @@
         "updated_at": "2026-12-14T04:29:45.935075111Z"
       },
       {
+        "board_id": "03443261-e822-4d13-812a-cb9f74276718",
+        "card_number": 16,
+        "column_id": "bca19dec-1d68-48e6-96d0-0cef555ff346",
+        "completed_at": null,
+        "created_at": "2026-12-18T03:42:21.583517054Z",
+        "description": null,
+        "due_date": null,
+        "id": "45caed60-b21d-4a91-b693-022b4ebe988e",
+        "points": null,
+        "position": 0,
+        "prefix": "task",
+        "priority": "Medium",
+        "sprint_id": null,
+        "sprint_logs": [],
+        "status": "Todo",
+        "title": "All hidden directories in the home directory need to be declared permanent or else deleted",
+        "updated_at": "2026-12-18T03:42:21.583517054Z"
+      },
+      {
+        "board_id": "13387261-b7b8-4144-96c2-ae07b101d970",
+        "card_number": 17,
+        "column_id": "32c8fdde-41a7-45e9-b034-7b9cb821823c",
+        "completed_at": null,
+        "created_at": "2026-12-18T03:45:05.662493539Z",
+        "description": "All hidden directories in the home directory are purged regularly unless explicitly declared to persist.\n",
+        "due_date": null,
+        "id": "25f4759e-5b5d-4e5f-9d68-0625a3fc9e1f",
+        "points": null,
+        "position": 0,
+        "prefix": "task",
+        "priority": "Medium",
+        "sprint_id": null,
+        "sprint_logs": [],
+        "status": "Todo",
+        "title": "Impermanence: Hidden Directory Purge",
+        "updated_at": "2026-12-18T03:45:51.218851782Z"
+      },
+      {
         "board_id": "ddc8fab8-204d-4a01-a0fd-4aef50a08b8b",
         "card_number": 2,
         "column_id": "4d4b4b19-e980-4df7-b1ef-7542a0475a6b",
@@ -387,6 +483,25 @@
         "updated_at": "2026-12-14T04:04:56.173704830Z"
       },
       {
+        "board_id": "13387261-b7b8-4144-96c2-ae07b101d970",
+        "card_number": 18,
+        "column_id": "32c8fdde-41a7-45e9-b034-7b9cb821823c",
+        "completed_at": null,
+        "created_at": "2026-12-18T03:46:37.080648185Z",
+        "description": null,
+        "due_date": null,
+        "id": "db04201c-7e9a-4b0f-9e69-7ed1d4ff7495",
+        "points": null,
+        "position": 1,
+        "prefix": "task",
+        "priority": "Medium",
+        "sprint_id": null,
+        "sprint_logs": [],
+        "status": "Todo",
+        "title": "Desktop Environment: Hardware Accomodation",
+        "updated_at": "2026-12-18T03:47:34.914335743Z"
+      },
+      {
         "board_id": "53369686-363c-4336-b686-33b3bb7839c1",
         "card_number": 9,
         "column_id": "347e013d-80d9-4352-b76b-7658ab579787",
@@ -404,6 +519,25 @@
         "status": "Todo",
         "title": "jless",
         "updated_at": "2026-12-14T04:04:59.495797333Z"
+      },
+      {
+        "board_id": "13387261-b7b8-4144-96c2-ae07b101d970",
+        "card_number": 19,
+        "column_id": "32c8fdde-41a7-45e9-b034-7b9cb821823c",
+        "completed_at": null,
+        "created_at": "2026-12-18T03:48:37.373651298Z",
+        "description": null,
+        "due_date": null,
+        "id": "7c7df10c-b488-4d16-80fe-a28bb75c9040",
+        "points": null,
+        "position": 2,
+        "prefix": "task",
+        "priority": "Medium",
+        "sprint_id": null,
+        "sprint_logs": [],
+        "status": "Todo",
+        "title": "Features: Hardware Override CAPS to ESC",
+        "updated_at": "2026-12-18T03:51:17.607862115Z"
       },
       {
         "board_id": "53369686-363c-4336-b686-33b3bb7839c1",
@@ -425,6 +559,25 @@
         "updated_at": "2026-12-14T04:05:03.658169695Z"
       },
       {
+        "board_id": "13387261-b7b8-4144-96c2-ae07b101d970",
+        "card_number": 20,
+        "column_id": "32c8fdde-41a7-45e9-b034-7b9cb821823c",
+        "completed_at": null,
+        "created_at": "2026-12-18T03:49:29.648507195Z",
+        "description": null,
+        "due_date": null,
+        "id": "3858da1a-6d96-4f8b-9fec-37242c5147bb",
+        "points": null,
+        "position": 3,
+        "prefix": "task",
+        "priority": "Medium",
+        "sprint_id": null,
+        "sprint_logs": [],
+        "status": "Todo",
+        "title": "Configuration: Hardware Agnostic Config for New Machines",
+        "updated_at": "2026-12-18T03:49:29.648507195Z"
+      },
+      {
         "board_id": "53369686-363c-4336-b686-33b3bb7839c1",
         "card_number": 11,
         "column_id": "347e013d-80d9-4352-b76b-7658ab579787",
@@ -442,6 +595,25 @@
         "status": "Todo",
         "title": "zathura",
         "updated_at": "2026-12-14T04:05:08.792114097Z"
+      },
+      {
+        "board_id": "13387261-b7b8-4144-96c2-ae07b101d970",
+        "card_number": 21,
+        "column_id": "32c8fdde-41a7-45e9-b034-7b9cb821823c",
+        "completed_at": null,
+        "created_at": "2026-12-18T03:50:07.543620346Z",
+        "description": null,
+        "due_date": null,
+        "id": "65fcf832-df67-43f0-9ba8-6bf18d5bfbad",
+        "points": null,
+        "position": 4,
+        "prefix": "task",
+        "priority": "Medium",
+        "sprint_id": null,
+        "sprint_logs": [],
+        "status": "Todo",
+        "title": "Hosts: New user for inspiron-15-7000",
+        "updated_at": "2026-12-18T03:50:07.543620346Z"
       },
       {
         "board_id": "53369686-363c-4336-b686-33b3bb7839c1",
@@ -463,6 +635,25 @@
         "updated_at": "2026-12-14T04:05:15.344663183Z"
       },
       {
+        "board_id": "13387261-b7b8-4144-96c2-ae07b101d970",
+        "card_number": 22,
+        "column_id": "32c8fdde-41a7-45e9-b034-7b9cb821823c",
+        "completed_at": null,
+        "created_at": "2026-12-18T03:50:33.488617669Z",
+        "description": null,
+        "due_date": null,
+        "id": "57841c55-e378-4284-a731-29508347dfba",
+        "points": null,
+        "position": 5,
+        "prefix": "task",
+        "priority": "High",
+        "sprint_id": null,
+        "sprint_logs": [],
+        "status": "Todo",
+        "title": "Features: Clipboard: Vim integration",
+        "updated_at": "2026-12-18T03:54:51.960721923Z"
+      },
+      {
         "board_id": "53369686-363c-4336-b686-33b3bb7839c1",
         "card_number": 13,
         "column_id": "347e013d-80d9-4352-b76b-7658ab579787",
@@ -482,6 +673,25 @@
         "updated_at": "2026-12-14T04:05:19.444830994Z"
       },
       {
+        "board_id": "13387261-b7b8-4144-96c2-ae07b101d970",
+        "card_number": 23,
+        "column_id": "32c8fdde-41a7-45e9-b034-7b9cb821823c",
+        "completed_at": null,
+        "created_at": "2026-12-18T03:50:55.561263561Z",
+        "description": null,
+        "due_date": null,
+        "id": "64c0899e-2e42-4f07-8c5b-5f5fedfe74f7",
+        "points": null,
+        "position": 6,
+        "prefix": "task",
+        "priority": "Medium",
+        "sprint_id": null,
+        "sprint_logs": [],
+        "status": "Todo",
+        "title": "Features: Add curl",
+        "updated_at": "2026-12-18T03:50:55.561263561Z"
+      },
+      {
         "board_id": "53369686-363c-4336-b686-33b3bb7839c1",
         "card_number": 14,
         "column_id": "347e013d-80d9-4352-b76b-7658ab579787",
@@ -499,6 +709,215 @@
         "status": "Todo",
         "title": "kanban",
         "updated_at": "2026-12-14T04:05:21.721352970Z"
+      },
+      {
+        "board_id": "13387261-b7b8-4144-96c2-ae07b101d970",
+        "card_number": 24,
+        "column_id": "32c8fdde-41a7-45e9-b034-7b9cb821823c",
+        "completed_at": null,
+        "created_at": "2026-12-18T03:51:33.123338863Z",
+        "description": null,
+        "due_date": null,
+        "id": "c7e0a7df-7c4e-4774-94be-ec2188ec812e",
+        "points": null,
+        "position": 7,
+        "prefix": "task",
+        "priority": "Medium",
+        "sprint_id": null,
+        "sprint_logs": [],
+        "status": "Todo",
+        "title": "Features: Add jq",
+        "updated_at": "2026-12-18T03:51:33.123338863Z"
+      },
+      {
+        "board_id": "13387261-b7b8-4144-96c2-ae07b101d970",
+        "card_number": 25,
+        "column_id": "32c8fdde-41a7-45e9-b034-7b9cb821823c",
+        "completed_at": null,
+        "created_at": "2026-12-18T03:51:40.847339590Z",
+        "description": null,
+        "due_date": null,
+        "id": "1d0f284e-88f8-4cb0-acb3-df3bbdd941e1",
+        "points": null,
+        "position": 8,
+        "prefix": "task",
+        "priority": "Medium",
+        "sprint_id": null,
+        "sprint_logs": [],
+        "status": "Todo",
+        "title": "Features: Add jless",
+        "updated_at": "2026-12-18T03:51:40.847339590Z"
+      },
+      {
+        "board_id": "13387261-b7b8-4144-96c2-ae07b101d970",
+        "card_number": 26,
+        "column_id": "32c8fdde-41a7-45e9-b034-7b9cb821823c",
+        "completed_at": null,
+        "created_at": "2026-12-18T03:51:51.613646194Z",
+        "description": null,
+        "due_date": null,
+        "id": "48319a82-8f9f-4ff8-ab29-ba2b10714c85",
+        "points": null,
+        "position": 9,
+        "prefix": "task",
+        "priority": "Medium",
+        "sprint_id": null,
+        "sprint_logs": [],
+        "status": "Todo",
+        "title": "Features: Add typst",
+        "updated_at": "2026-12-18T03:51:51.613646194Z"
+      },
+      {
+        "board_id": "13387261-b7b8-4144-96c2-ae07b101d970",
+        "card_number": 27,
+        "column_id": "32c8fdde-41a7-45e9-b034-7b9cb821823c",
+        "completed_at": null,
+        "created_at": "2026-12-18T03:51:58.638255061Z",
+        "description": null,
+        "due_date": null,
+        "id": "a642cffb-9fdc-454a-819f-6e8bf95e3be8",
+        "points": null,
+        "position": 10,
+        "prefix": "task",
+        "priority": "Medium",
+        "sprint_id": null,
+        "sprint_logs": [],
+        "status": "Todo",
+        "title": "Features: Add zathura",
+        "updated_at": "2026-12-18T03:51:58.638255061Z"
+      },
+      {
+        "board_id": "13387261-b7b8-4144-96c2-ae07b101d970",
+        "card_number": 28,
+        "column_id": "32c8fdde-41a7-45e9-b034-7b9cb821823c",
+        "completed_at": null,
+        "created_at": "2026-12-18T03:52:14.787813322Z",
+        "description": null,
+        "due_date": null,
+        "id": "6d020048-2f8f-49bb-933f-47eab25d43bb",
+        "points": null,
+        "position": 11,
+        "prefix": "task",
+        "priority": "Medium",
+        "sprint_id": null,
+        "sprint_logs": [],
+        "status": "Todo",
+        "title": "Features: Add lazygit",
+        "updated_at": "2026-12-18T03:52:14.787813322Z"
+      },
+      {
+        "board_id": "13387261-b7b8-4144-96c2-ae07b101d970",
+        "card_number": 29,
+        "column_id": "32c8fdde-41a7-45e9-b034-7b9cb821823c",
+        "completed_at": null,
+        "created_at": "2026-12-18T03:52:21.818628254Z",
+        "description": null,
+        "due_date": null,
+        "id": "4036ec1e-f9f5-4a1b-8f1e-d71463e5af90",
+        "points": null,
+        "position": 12,
+        "prefix": "task",
+        "priority": "Medium",
+        "sprint_id": null,
+        "sprint_logs": [],
+        "status": "Todo",
+        "title": "Features: Add kanban",
+        "updated_at": "2026-12-18T03:52:21.818628254Z"
+      },
+      {
+        "board_id": "13387261-b7b8-4144-96c2-ae07b101d970",
+        "card_number": 30,
+        "column_id": "32c8fdde-41a7-45e9-b034-7b9cb821823c",
+        "completed_at": null,
+        "created_at": "2026-12-18T03:52:36.020719582Z",
+        "description": null,
+        "due_date": null,
+        "id": "fbafb743-21c9-4858-b8b9-ec30c3b450a3",
+        "points": null,
+        "position": 13,
+        "prefix": "task",
+        "priority": "Medium",
+        "sprint_id": null,
+        "sprint_logs": [],
+        "status": "Todo",
+        "title": "Features: Add fetch",
+        "updated_at": "2026-12-18T03:52:36.020719582Z"
+      },
+      {
+        "board_id": "13387261-b7b8-4144-96c2-ae07b101d970",
+        "card_number": 31,
+        "column_id": "32c8fdde-41a7-45e9-b034-7b9cb821823c",
+        "completed_at": null,
+        "created_at": "2026-12-18T03:53:00.444929069Z",
+        "description": null,
+        "due_date": null,
+        "id": "e3022e98-b63f-47a8-871c-db7ff49fd069",
+        "points": null,
+        "position": 14,
+        "prefix": "task",
+        "priority": "High",
+        "sprint_id": null,
+        "sprint_logs": [],
+        "status": "Todo",
+        "title": "Hosts: Bootable USB: Features: tmux",
+        "updated_at": "2026-12-18T03:55:12.739316629Z"
+      },
+      {
+        "board_id": "13387261-b7b8-4144-96c2-ae07b101d970",
+        "card_number": 32,
+        "column_id": "32c8fdde-41a7-45e9-b034-7b9cb821823c",
+        "completed_at": null,
+        "created_at": "2026-12-18T03:53:48.907788098Z",
+        "description": null,
+        "due_date": null,
+        "id": "e427c999-2e28-46d4-88a8-245a257580ee",
+        "points": null,
+        "position": 15,
+        "prefix": "task",
+        "priority": "Medium",
+        "sprint_id": null,
+        "sprint_logs": [],
+        "status": "Todo",
+        "title": "Artaeum: View Arteaum repo the config was built from",
+        "updated_at": "2026-12-18T03:53:48.907788098Z"
+      },
+      {
+        "board_id": "13387261-b7b8-4144-96c2-ae07b101d970",
+        "card_number": 33,
+        "column_id": "32c8fdde-41a7-45e9-b034-7b9cb821823c",
+        "completed_at": null,
+        "created_at": "2026-12-18T03:54:09.361475855Z",
+        "description": null,
+        "due_date": null,
+        "id": "e73040e4-09df-46e2-87c4-7f1c8974e4d4",
+        "points": null,
+        "position": 16,
+        "prefix": "task",
+        "priority": "Medium",
+        "sprint_id": null,
+        "sprint_logs": [],
+        "status": "Todo",
+        "title": "Features: Man Pages: system-wide indexing",
+        "updated_at": "2026-12-18T03:54:09.361475855Z"
+      },
+      {
+        "board_id": "13387261-b7b8-4144-96c2-ae07b101d970",
+        "card_number": 34,
+        "column_id": "32c8fdde-41a7-45e9-b034-7b9cb821823c",
+        "completed_at": null,
+        "created_at": "2026-12-18T03:54:22.060443100Z",
+        "description": null,
+        "due_date": null,
+        "id": "9b4c3f66-b768-4fb1-949d-026aa2c25339",
+        "points": null,
+        "position": 17,
+        "prefix": "task",
+        "priority": "Medium",
+        "sprint_id": null,
+        "sprint_logs": [],
+        "status": "Todo",
+        "title": "Features: Man Pages: consolidation of man pages",
+        "updated_at": "2026-12-18T03:54:22.060443100Z"
       }
     ],
     "columns": [
@@ -613,6 +1032,16 @@
         "wip_limit": null
       },
       {
+        "board_id": "13387261-b7b8-4144-96c2-ae07b101d970",
+        "created_at": "2026-12-18T03:44:10.964031466Z",
+        "default_status": "Todo",
+        "id": "32c8fdde-41a7-45e9-b034-7b9cb821823c",
+        "name": "TODO",
+        "position": 0,
+        "updated_at": "2026-12-18T03:44:10.964031466Z",
+        "wip_limit": null
+      },
+      {
         "board_id": "ddc8fab8-204d-4a01-a0fd-4aef50a08b8b",
         "created_at": "2026-12-14T03:46:39.030688706Z",
         "default_status": "InProgress",
@@ -720,6 +1149,16 @@
         "name": "Doing",
         "position": 1,
         "updated_at": "2026-12-14T04:38:10.695967538Z",
+        "wip_limit": null
+      },
+      {
+        "board_id": "13387261-b7b8-4144-96c2-ae07b101d970",
+        "created_at": "2026-12-18T03:44:10.964033509Z",
+        "default_status": "InProgress",
+        "id": "a25d154b-d356-46a5-aba8-515c20bf26fd",
+        "name": "Doing",
+        "position": 1,
+        "updated_at": "2026-12-18T03:44:10.964033509Z",
         "wip_limit": null
       },
       {
@@ -831,6 +1270,16 @@
         "position": 2,
         "updated_at": "2026-12-14T04:38:10.695968427Z",
         "wip_limit": null
+      },
+      {
+        "board_id": "13387261-b7b8-4144-96c2-ae07b101d970",
+        "created_at": "2026-12-18T03:44:10.964034455Z",
+        "default_status": "Done",
+        "id": "9539debd-2fa8-4207-a07c-0984df5116f0",
+        "name": "Complete",
+        "position": 2,
+        "updated_at": "2026-12-18T03:44:10.964034455Z",
+        "wip_limit": null
       }
     ],
     "graph": {
@@ -846,7 +1295,7 @@
     },
     "prefixes": [
       {
-        "card_counter": 15,
+        "card_counter": 34,
         "name": "task",
         "sprint_counter": 0
       }
