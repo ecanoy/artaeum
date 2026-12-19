@@ -22,7 +22,7 @@
           services.getty.autologinUser = "ethan";
           boot.enableContainers = true;
           time.timeZone = "America/New_York";
-          networking.hostName = "inpsiron-15-7000";
+          networking.hostName = "inspiron-15-7000";
           system.stateVersion = "25.05";
           nix.settings.experimental-features = [
             "nix-command"
