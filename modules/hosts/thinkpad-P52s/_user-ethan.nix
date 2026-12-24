@@ -36,6 +36,7 @@
         lazygit
         fetch
         kanban
+        plantuml
       ];
     };
 
