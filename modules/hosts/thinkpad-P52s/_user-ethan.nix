@@ -37,6 +37,7 @@
         fetch
         kanban
         d2
+        entr
       ];
     };
 
