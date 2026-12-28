@@ -2,7 +2,7 @@
   home-manager.users.ethan = {
     imports = with homeModules; [
       # Desktop Environment
-      whq
+      minerva
 
       # Shell Utilities
       qman

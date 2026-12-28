@@ -1,5 +1,5 @@
 {...}: {
-  flake.homeModules.whq = {pkgs, ...}: {
+  flake.homeModules.minerva = {pkgs, ...}: {
     wayland.windowManager.hyprland = {
       enable = true;
       configType = "lua";
