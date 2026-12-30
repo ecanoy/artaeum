@@ -34,12 +34,42 @@ Scope {
         ]
     }
 
+    function focusCommand(policy: string): var {
+        return [
+            "kitten", "@",
+            "--to", socket,
+            "resize-os-window",
+            "--action=os-panel",
+            "--incremental",
+            "focus-policy=" + policy,
+        ];
+    }
+
+    Process {
+        id: acquireFocus;
+
+        command: root.focusCommand("exclusive");
+    }
+
+    Process {
+        id: releaseFocus;
+
+        command: root.focusCommand("not-allowed");
+
+        onExited: {
+            Quickshell.execDetached(root.visibilityCommand("hide"));
+        }
+    }
+
     Process {
         id: show;
 
         command: root.visibilityCommand("show");
+
         onExited: (exitCode, exitStatus) => {
-            if (exitCode !== 0 && !kitty.running)
+            if (exitCode === 0)
+                acquireFocus.running = true;
+            else if (!kitty.running)
                 kitty.running = true;
         }
     }
@@ -58,7 +88,7 @@ Scope {
         }
 
         function hide(): void {
-            Quickshell.execDetached(root.visibilityCommand("hide"));
+            releaseFocus.running = true;
         }
     }
 }
