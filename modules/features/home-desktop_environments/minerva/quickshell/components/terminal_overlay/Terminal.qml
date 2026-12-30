@@ -1,0 +1,94 @@
+import Quickshell
+import Quickshell.Io
+
+Scope {
+    id: root;
+
+    readonly property string socket:
+        "unix:" + Quickshell.env("XDG_RUNTIME_DIR") + "/minerva-terminal.sock";
+
+    readonly property var panelCommand: [
+        "kitten", "panel",
+        "--edge=center",
+        "--layer=overlay",
+        "--focus-policy=exclusive",
+        "--exclusive-zone=-1",
+        "--listen-on=" + socket,
+
+        "-o", "allow_remote_control=socket-only",
+        "-o", "background_opacity=0.5",
+        "-o", "dynamic_background_opacity=yes",
+
+        "-o", "map ctrl+shift+up set_background_opacity -0.05",
+        "-o", "map ctrl+shift+down set_background_opacity +0.05",
+
+        "bash", "--login",
+    ];
+
+    function visibilityCommand(action: string): var {
+        return [
+            "kitten", "@",
+            "--to", socket,
+            "resize-os-window",
+            "--action=" + action,
+        ]
+    }
+
+    function focusCommand(policy: string): var {
+        return [
+            "kitten", "@",
+            "--to", socket,
+            "resize-os-window",
+            "--action=os-panel",
+            "--incremental",
+            "focus-policy=" + policy,
+        ];
+    }
+
+    Process {
+        id: acquireFocus;
+
+        command: root.focusCommand("exclusive");
+    }
+
+    Process {
+        id: releaseFocus;
+
+        command: root.focusCommand("not-allowed");
+
+        onExited: {
+            Quickshell.execDetached(root.visibilityCommand("hide"));
+        }
+    }
+
+    Process {
+        id: show;
+
+        command: root.visibilityCommand("show");
+
+        onExited: (exitCode, exitStatus) => {
+            if (exitCode === 0)
+                acquireFocus.running = true;
+            else if (!kitty.running)
+                kitty.running = true;
+        }
+    }
+
+    Process {
+        id: kitty;
+
+        command: root.panelCommand;
+    }
+
+    IpcHandler {
+        target: "terminal";
+
+        function open(): void {
+            show.running = true;
+        }
+
+        function hide(): void {
+            releaseFocus.running = true;
+        }
+    }
+}
