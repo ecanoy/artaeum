@@ -9,6 +9,11 @@ Scope {
 
     readonly property var panelCommand: [
         "kitten", "panel",
+        "--app-id=overlay-terminal",
+        "--single-instance",
+        "--instance-group=overlay-terminal",
+        "--toggle-visibility",
+
         "--edge=center",
         "--layer=overlay",
         "--focus-policy=exclusive",
@@ -25,70 +30,11 @@ Scope {
         "bash", "--login",
     ];
 
-    function visibilityCommand(action: string): var {
-        return [
-            "kitten", "@",
-            "--to", socket,
-            "resize-os-window",
-            "--action=" + action,
-        ]
-    }
-
-    function focusCommand(policy: string): var {
-        return [
-            "kitten", "@",
-            "--to", socket,
-            "resize-os-window",
-            "--action=os-panel",
-            "--incremental",
-            "focus-policy=" + policy,
-        ];
-    }
-
-    Process {
-        id: acquireFocus;
-
-        command: root.focusCommand("exclusive");
-    }
-
-    Process {
-        id: releaseFocus;
-
-        command: root.focusCommand("not-allowed");
-
-        onExited: {
-            Quickshell.execDetached(root.visibilityCommand("hide"));
-        }
-    }
-
-    Process {
-        id: show;
-
-        command: root.visibilityCommand("show");
-
-        onExited: (exitCode, exitStatus) => {
-            if (exitCode === 0)
-                acquireFocus.running = true;
-            else if (!kitty.running)
-                kitty.running = true;
-        }
-    }
-
-    Process {
-        id: kitty;
-
-        command: root.panelCommand;
-    }
-
     IpcHandler {
         target: "terminal";
 
-        function open(): void {
-            show.running = true;
-        }
-
-        function hide(): void {
-            releaseFocus.running = true;
+        function toggle(): void {
+            Quickshell.execDetached(root.panelCommand);
         }
     }
 }
