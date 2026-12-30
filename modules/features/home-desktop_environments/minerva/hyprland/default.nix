@@ -12,6 +12,7 @@
           ./bindings-media.lua
           ./bindings-workspaces.lua
           ./bindings-tiling.lua
+          ./bindings-terminal.lua
           ./general.lua
           ./monitors.lua
         ];
