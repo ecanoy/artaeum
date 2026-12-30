@@ -11,6 +11,7 @@
         };
 
         system.configurationRevision = inputs.self.rev or inputs.self.dirtyRev or null;
+        system.nixos.tags = [ "Artaeum-${version}-${revision}" ];
         environment.etc."artaeum-version".text = "${version}-${revision}\n";
 
         programs.bash.interactiveShellInit = ''

@@ -4,11 +4,14 @@ import Quickshell.Io
 Scope {
     id: root;
 
+    property bool terminalVisible: false;
+
     readonly property string socket:
         "unix:" + Quickshell.env("XDG_RUNTIME_DIR") + "/minerva-terminal.sock";
 
     readonly property var panelCommand: [
         "kitten", "panel",
+        "--app-id=overlay-terminal",
         "--edge=center",
         "--layer=overlay",
         "--focus-policy=exclusive",
@@ -22,7 +25,7 @@ Scope {
         "-o", "map ctrl+shift+up set_background_opacity -0.05",
         "-o", "map ctrl+shift+down set_background_opacity +0.05",
 
-        "bash", "--login",
+        "-o", "shell=bash --login",
     ];
 
     function visibilityCommand(action: string): var {
@@ -31,7 +34,7 @@ Scope {
             "--to", socket,
             "resize-os-window",
             "--action=" + action,
-        ]
+        ];
     }
 
     function focusCommand(policy: string): var {
@@ -57,7 +60,18 @@ Scope {
         command: root.focusCommand("not-allowed");
 
         onExited: {
-            Quickshell.execDetached(root.visibilityCommand("hide"));
+            hide.running = true;
+        }
+    }
+
+    Process {
+        id: hide;
+
+        command: root.visibilityCommand("hide");
+
+        onExited: (exitCode, exitStatus) => {
+            if (exitCode === 0)
+                root.terminalVisible = false;
         }
     }
 
@@ -67,10 +81,12 @@ Scope {
         command: root.visibilityCommand("show");
 
         onExited: (exitCode, exitStatus) => {
-            if (exitCode === 0)
+            if (exitCode === 0) {
+                root.terminalVisible = true;
                 acquireFocus.running = true;
-            else if (!kitty.running)
+            } else if (!kitty.running) {
                 kitty.running = true;
+            }
         }
     }
 
@@ -78,17 +94,28 @@ Scope {
         id: kitty;
 
         command: root.panelCommand;
+
+        onStarted: {
+            root.terminalVisible = true;
+        }
+
+        onExited: {
+            root.terminalVisible = false;
+        }
     }
 
     IpcHandler {
         target: "terminal";
 
-        function open(): void {
-            show.running = true;
-        }
+        function toggle(): void {
+            if (show.running || hide.running ||
+                acquireFocus.running || releaseFocus.running)
+                return;
 
-        function hide(): void {
-            releaseFocus.running = true;
+            if (root.terminalVisible)
+                releaseFocus.running = true;
+            else
+                show.running = true;
         }
     }
 }
