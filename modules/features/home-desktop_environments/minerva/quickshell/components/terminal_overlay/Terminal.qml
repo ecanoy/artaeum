@@ -19,8 +19,8 @@ Scope {
         "-o", "background_opacity=0.5",
         "-o", "dynamic_background_opacity=yes",
 
-        "-o", "map ctrl+shift+up set_background_opacity +0.05",
-        "-o", "map ctrl+shift+down set_background_opacity -0.05",
+        "-o", "map ctrl+shift+up set_background_opacity -0.05",
+        "-o", "map ctrl+shift+down set_background_opacity +0.05",
     ];
 
     function visibilityCommand(action: string): var {
