@@ -4,56 +4,59 @@ import Quickshell.Io
 Scope {
     id: root;
 
-    property bool opened: false;
+    readonly property string socket:
+        "unix:" + Quickshell.env("XDG_RUNTIME_DIR") + "/minerva-terminal.sock";
 
-    readonly property var command: [
+    readonly property var panelCommand: [
         "kitten", "panel",
         "--edge=center",
         "--layer=overlay",
         "--focus-policy=exclusive",
         "--exclusive-zone=-1",
-        "--single-instance",
-        "--instance-group=minerva-terminal",
-        "--toggle-visibility",
+        "--listen-on=" + socket,
 
+        "-o", "allow_remote_control=socket-only",
         "-o", "background_opacity=0.5",
         "-o", "dynamic_background_opacity=yes",
 
         "-o", "map ctrl+shift+up set_background_opacity +0.05",
         "-o", "map ctrl+shift+down set_background_opacity -0.05",
-        "-o", "map ctrl+shift+escape launch --type=background qs -c quickshell ipc call terminal hide"
     ];
+
+    function visibilityCommand(action: string): var {
+        return [
+            "kitten", "@",
+            "--to", socket,
+            "resize-os-window",
+            "--action=" + action,
+        ]
+    }
+
+    Process {
+        id: show;
+
+        command: root.visibilityCommand("show");
+        onExited: (exitCode, exitStatus) => {
+            if (exitCode !== 0 && !kitty.running)
+                kitty.running = true;
+        }
+    }
 
     Process {
         id: kitty;
 
-        command: root.command;
-        onExited: root.opened = false;
+        command: root.panelCommand;
     }
 
     IpcHandler {
         target: "terminal";
 
         function open(): void {
-            if (root.opened)
-                return
-
-            if (kitty.running)
-                Quickshell.execDetached(root.command);
-            else
-                kitty.running = true;
-
-            root.opened = true;
+            show.running = true;
         }
 
         function hide(): void {
-            if (!root.opened)
-                return
-
-            if (kitty.running)
-                Quickshell.execDetached(root.command);
-
-            root.opened = false;
+            Quickshell.execDetached(root.visibilityCommand("hide"));
         }
     }
 }
