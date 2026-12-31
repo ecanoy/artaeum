@@ -104,6 +104,8 @@ impl: implementation {
             "shell.qml" -> components/.topbar/: Declares
             "shell.qml" -> components/.wallpaper/: Declares
             "shell.qml" -> components/.terminal/: Declares
+
+            "default.nix" -> "shell.qml": Declares
         }
 
         quickshell/.components/ -> "fonts.nix": References

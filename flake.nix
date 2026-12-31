@@ -1,7 +1,10 @@
 {
   outputs = inputs:
+
+
     let
-      version = "0.0.1";
+      # Configuration settings applicable to the entire Artaeum fleet, regardless of host.
+      version = "0.0.2";
       revision = inputs.self.shortRev or "dirty";
 
       artaeum = {
@@ -37,6 +40,11 @@
         })
         flake.nixosConfigurations;
     };
+
+
+
+
+
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
