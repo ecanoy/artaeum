@@ -1,10 +1,10 @@
 { pkgs, homeModules, ... }: {
   home-manager.users.ethan = {
     imports = with homeModules; [
-      # Desktop Environment
+      # Shell
       minerva
 
-      # Shell Utilities
+      # CL Utilities
       qman
       codex
       bootiso
