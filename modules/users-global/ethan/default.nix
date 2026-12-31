@@ -17,8 +17,8 @@
       shellInit = builtins.concatStringsSep "\n" (map builtins.readFile [
         ./scripts/swgen.sh
         ./scripts/lsgen.sh
+        ./scripts/launch.sh
       ]);
     };
-
   };
 }
