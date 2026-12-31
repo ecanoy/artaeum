@@ -10,14 +10,14 @@
     programs.bash = {
       enable = true;
       shellAliases = {
-        lsgen = "sudo nix-env -p /nix/var/nix/profiles/system --list-generations";
         delgen = "sudo nix-env -p /nix/var/nix/profiles/system --delete-generations";
         clnix = "sudo nix-collect-garbage";
-        #nrs = "sudo nixos-rebuild switch --flake";
-        #nrb = "sudo nixos-rebuild switch --rollback";
         k = "kanban kanban.json";
       };
-      shellInit = builtins.readFile ./scripts/swgen.sh;
+      shellInit = builtins.concatStringsSep "\n" (map builtins.readFile [
+        ./scripts/swgen.sh
+        ./scripts/lsgen.sh
+      ]);
     };
 
   };
