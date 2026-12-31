@@ -4,7 +4,7 @@
 
     let
       # Configuration settings applicable to the entire Artaeum fleet, regardless of host.
-      version = "0.0.2";
+      version = "0.0.3";
       revision = inputs.self.shortRev or "dirty";
 
       artaeum = {
