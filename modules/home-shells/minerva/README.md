@@ -8,7 +8,7 @@ The following Wayland layers are composed. Quickshell is used to compose all lay
         Hideaway Terminal
     Top
         Status Bar
-    Windows
+    Compositor
         Hyprland
     Bottom
         Fetch Animation
