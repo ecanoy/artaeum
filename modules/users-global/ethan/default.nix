@@ -14,7 +14,7 @@
         clnix = "sudo nix-collect-garbage";
         k = "kanban kanban.json";
       };
-      shellInit = builtins.concatStringsSep "\n" (map builtins.readFile [
+      interactiveShellInit = builtins.concatStringsSep "\n" (map builtins.readFile [
         ./scripts/swgen.sh
         ./scripts/lsgen.sh
         ./scripts/launch.sh
