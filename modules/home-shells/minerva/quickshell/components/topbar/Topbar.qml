@@ -2,6 +2,8 @@
 //      Configures a top status bar.
 //  Consumes:
 //      Quickshell::PanelWindow
+//      Quickshell.Wayland::WlrLayer
+//      Quickshell.Wayland::WlrLayershell
 //      QtQuick::Item
 //      QtQuick.Layouts::Layout
 //      QtQuick.Layouts::RowLayout
@@ -13,12 +15,15 @@
 //      Topbar -> qs
 
 import Quickshell
+import Quickshell.Wayland
 import QtQuick
 import QtQuick.Layouts
 import qs
 
 
 PanelWindow {
+    WlrLayershell.layer: WlrLayer.Top;
+
     anchors {
         top: true;
         left: true;
