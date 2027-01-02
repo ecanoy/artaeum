@@ -10,6 +10,7 @@
         config.flake.nixosModules.bluetooth
         config.flake.nixosModules.printing
         config.flake.nixosModules.network-drive
+        config.flake.nixosModules.swap-caps-esc
         
         {
           imports = [
