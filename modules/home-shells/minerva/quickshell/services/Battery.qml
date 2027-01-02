@@ -1,3 +1,16 @@
+//  Purpose:
+//      Provides a background service that retrieves the current battery capacity every two seconds.
+//  Consumes:
+//      Quickshell::Singleton
+//      Quickshell.Io::Process
+//      Quickshell.Io::SplitParser
+//      QtQuick::Timer
+//      coreutils::"cat"
+//      "/sys/class/power_supply/BAT0/capacity"
+//      "/sys/class/power_supply/BAT1/capacity"
+//  Exposes:
+//      Battery.bat0, Battery.bat1 -> qs
+
 pragma Singleton
 
 import Quickshell

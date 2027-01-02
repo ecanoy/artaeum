@@ -1,8 +1,21 @@
+//  Purpose:
+//      Provides a background service that retrieves the current cpu usage every two seconds.
+//  Consumes:
+//      Quickshell::Singleton
+//      Quickshell.Io::Process
+//      Quickshell.Io::SplitParser
+//      QtQuick::Timer
+//      bash::"sh"
+//      coreutils::"head"
+//      "/proc/stat"
+//  Exposes:
+//      Cpu.usage -> qs
+
 pragma Singleton
 
-import Quickshell               // basic import
-import Quickshell.Io            // for stdout
-import QtQuick                  // basic import
+import Quickshell
+import Quickshell.Io
+import QtQuick
 
 
 Singleton {

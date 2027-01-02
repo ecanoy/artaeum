@@ -1,3 +1,18 @@
+//  Purpose:
+//      Manage a Kitty terminal in the Wayland overlay layer.
+//      Control its visibility and focus through Quickshell IPC.
+//  Consumes:
+//      Quickshell::Scope
+//      Quickshell::Quickshell.env()
+//      Quickshell.Io::Process
+//      Quickshell.Io::IpcHandler
+//      kitty::"kitten panel"
+//      kitty::"kitten @"
+//      $XDG_RUNTIME_DIR
+//  Exposes:
+//      Terminal -> qs
+//      terminal.toggle() -> qs ipc
+
 import Quickshell
 import Quickshell.Io
 

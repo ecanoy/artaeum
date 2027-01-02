@@ -1,3 +1,16 @@
+//  Purpose:
+//      Provides a background service that retrieves the current memory usage every two seconds.
+//  Consumes:
+//      Quickshell::Singleton
+//      Quickshell.Io::Process
+//      Quickshell.Io::SplitParser
+//      QtQuick::Timer
+//      bash::"sh"
+//      procps::"free"
+//      gnugrep::"grep"
+//  Exposes:
+//      Memory.usage -> qs
+
 pragma Singleton
 
 import Quickshell

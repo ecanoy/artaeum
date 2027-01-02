@@ -1,3 +1,13 @@
+--  Purpose:
+--      Declare keybindings for window management, application launching, and session termination.
+--  Consumes:
+--      hyprland::hl
+--      variables.lua::mainMod
+--      variables.lua::terminal
+--      variables.lua::browser
+--  Exposes:
+--      n/a
+
 hl.bind(mainMod .. " + C", hl.dsp.window.close())
 hl.bind(mainMod .. " + M", hl.dsp.exit())
 hl.bind(mainMod .. " + Return", hl.dsp.exec_cmd(terminal))

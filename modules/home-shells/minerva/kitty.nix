@@ -1,3 +1,10 @@
+#   Purpose:
+#       Enable and configure Kitty for Minerva
+#   Consumes:
+#       n/a
+#   Exposes:
+#       flake.homeModules.minerva -> flake-parts
+
 {...}: {
   flake.homeModules.minerva = {
     programs.kitty = {

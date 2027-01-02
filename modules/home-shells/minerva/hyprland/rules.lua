@@ -1,3 +1,10 @@
+--  Purpose
+--      Declare window rules governing maximization, focus, positioning, and floating behavior.
+--  Consumes:
+--      hyprland::hl
+--  Exposes:
+--      n/a
+
 local suppressMaximizeRule = hl.window_rule({
     name = "suppress-maximize-events",
     match = { class = ".*" },

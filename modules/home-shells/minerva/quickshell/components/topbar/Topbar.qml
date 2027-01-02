@@ -1,3 +1,17 @@
+//  Purpose:
+//      Configures a top status bar.
+//  Consumes:
+//      Quickshell::PanelWindow
+//      QtQuick::Item
+//      QtQuick.Layouts::Layout
+//      QtQuick.Layouts::RowLayout
+//      qs::Theme
+//      "."::VersionDisplay
+//      "."::Workspaces
+//      "."::SystemStats
+//  Exposes:
+//      Topbar -> qs
+
 import Quickshell
 import QtQuick
 import QtQuick.Layouts

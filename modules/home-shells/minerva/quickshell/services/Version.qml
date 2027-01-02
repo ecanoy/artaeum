@@ -1,3 +1,13 @@
+//  Purpose:
+//      Provides a background service that retrieves the current Artaeum version every two seconds.
+//  Consumes:
+//      Quickshell::Singleton
+//      Quickshell.Io::FileView
+//      QtQuick::Timer
+//      "/etc/artaeum-version"
+//  Exposes:
+//      Version.value -> qs
+
 pragma Singleton
 
 import Quickshell

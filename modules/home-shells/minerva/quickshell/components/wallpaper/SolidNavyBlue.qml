@@ -1,6 +1,17 @@
+//  Purpose:
+//      Declares a solid navy blue PanelWindow for use as a background.
+//  Consumes:
+//      Quickshell::PanelWindow
+//      Quickshell::ExclusionMode
+//      Quickshell::Region
+//      Quickshell.Wayland::WlrLayer
+//      Quickshell.Wayland::WlrLayershell
+//      qs::Theme
+//  Exposes:
+//      SolidNavyBlue -> qs
+
 import Quickshell
 import Quickshell.Wayland
-import QtQuick
 import qs
 
 

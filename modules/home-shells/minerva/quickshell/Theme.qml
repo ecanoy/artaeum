@@ -1,7 +1,15 @@
+//  Purpose:
+//      Provide a centralized declaration of style for Minerva
+//  Consumes:
+//      Quickshell::Singleton
+//      QtQuick::color
+//  Exposes:
+//      Theme.* to qs where * is the applicable property.
+
 pragma Singleton
 
-import Quickshell               // basic import
-import QtQuick                  // basic import
+import Quickshell
+import QtQuick
 
 
 Singleton {

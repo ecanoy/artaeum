@@ -1,3 +1,15 @@
+//  Purpose:
+//      Display Hyprland workspaces 1 thru 10, distinguish focus, occupied, and inactive workspaces, and allow selection by clicking.
+//  Consumes:
+//      QtQuick::Repeater
+//      QtQuick::Text
+//      QtQuick::MouseArea
+//      QtQuick.Layouts::RowLayout
+//      Quickshell.Hyprland::Hyprland
+//      qs::Theme
+//  Exposes:
+//      Workspaces -> qs
+
 import QtQuick
 import QtQuick.Layouts
 import Quickshell.Hyprland

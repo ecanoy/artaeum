@@ -1,3 +1,15 @@
+//  Purpose:
+//      Display specified system stats.
+//  Consumes:
+//      QtQuick::Text
+//      QtQuick.Layouts::RowLayout
+//      qs::Theme
+//      qs.services::Cpu
+//      qs.services::Memory
+//      qs.services::Battery
+//  Exposes:
+//      SystemStats -> qs
+
 import QtQuick
 import QtQuick.Layouts
 import qs

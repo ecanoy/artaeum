@@ -1,3 +1,12 @@
+//  Purpose:
+//      Display the current Artaeum version.
+//  Consumes:
+//      QtQuick::Text
+//      qs::Theme
+//      qs.services::Version
+//  Exposes:
+//      VersionDisplay -> qs
+
 import QtQuick
 import qs
 import qs.services

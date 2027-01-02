@@ -1,3 +1,12 @@
+--  Purpose:
+--      Bind media keys to volume, microphone, and display brightness controls.
+--  Consumes:
+--      hyprland::hl
+--      wireplumber::"wpctl"
+--      brightnessctl::"brightnessctl"
+--  Exposes:
+--      n/a
+
 hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd("wpctl set-volume -l 1 @DEFAULT_AUDIO_SINK@ 5%+"),  { locked = true, repeating = true })
 hl.bind("XF86AudioLowerVolume", hl.dsp.exec_cmd("wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-"),       { locked = true, repeating = true })
 hl.bind("XF86AudioMute",        hl.dsp.exec_cmd("wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"),      { locked = true, repeating = true })
