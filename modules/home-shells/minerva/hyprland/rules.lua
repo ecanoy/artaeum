@@ -10,7 +10,7 @@ local suppressMaximizeRule = hl.window_rule({
     match = { class = ".*" },
 
     suppress_event = "maximize",
-})
+});
 
 hl.window_rule({
     name = "fix-wayland-drugs",
@@ -24,11 +24,11 @@ hl.window_rule({
     },
 
     no_focus = true,
-})
+});
 
 hl.window_rule({
     name = "move-hyprland-run",
     match = { class = "hyprland-run" },
     move = "20 monitor_h-120",
     float = true,
-})
+});

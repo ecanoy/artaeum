@@ -5,6 +5,6 @@
 --  Exposes:
 --      terminal, browser, mainMod -> hyprland
 
-local terminal = "kitty"
-local browser = "firefox"
-local mainMod = "SUPER"
+local terminal = "kitty";
+local browser = "firefox";
+local mainMod = "SUPER";

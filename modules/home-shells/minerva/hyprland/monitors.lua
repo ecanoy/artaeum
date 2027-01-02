@@ -10,4 +10,4 @@ hl.monitor({
     mode = "preferred",
     position = "auto",
     scale = "auto",
-})
+});

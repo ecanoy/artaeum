@@ -7,6 +7,10 @@
 
 hl.config({
     general = {
-        layout = "dwindle"
-    }
-})
+        layout = "dwindle";
+    },
+
+    dwindle = {
+        preserve_split = true;
+    },
+});
